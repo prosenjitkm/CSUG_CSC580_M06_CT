@@ -1,0 +1,26 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# IDE/project-local files
+.idea/
+.vscode/
+
+# Generated training outputs and saved models
+cifar10_outputs/
+smoke_outputs*/
+logger_smoke_outputs/
+python_command_test/
+venv_command_test/
+*.keras
+*.h5
+
+# OS files
+.DS_Store
+Thumbs.db
